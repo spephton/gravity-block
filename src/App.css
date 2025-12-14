@@ -1,0 +1,96 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+h1 {
+  margin-bottom: 2rem;
+  font-size: 3rem;
+  color: #fff;
+}
+
+.game-container {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+.game-board {
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.85);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  border: 2px solid #333;
+}
+
+.overlay h2 {
+  font-size: 2.5rem;
+  margin: 0 0 1rem 0;
+  color: #f0f000;
+}
+
+.overlay p {
+  font-size: 1.2rem;
+  margin: 0.5rem 0;
+}
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  min-width: 200px;
+}
+
+.info-panel {
+  background: #2a2a2a;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 1rem;
+}
+
+.info-panel h3 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+  color: #888;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.stat {
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0;
+  color: #fff;
+}
+
+.controls {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.controls li {
+  margin: 0.5rem 0;
+  text-align: left;
+}
+
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
